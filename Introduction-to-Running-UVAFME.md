@@ -26,3 +26,13 @@ For a basic run, you must have these files present in the input directory:
   * _UVAFME2018_climate_ex_stddev.csv_
   * _UVAFME2018_site.csv_
   * _UVAFME2018_site.csv_
+
+See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) for more information about input/output files and parameterization.
+
+--------
+
+## Running the Model
+
+After you have prepared your input files and are ready to run the program, use the command “./UVAFME_vx file_list.txt” in a terminal or command prompt window. This will run the model. Once the model has finished running, your output files will be in the **output_data** directory. 
+
+See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) or the [website](https://uvafme.github.io/howtorun/) for more information.
