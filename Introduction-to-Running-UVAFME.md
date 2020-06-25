@@ -33,6 +33,6 @@ See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_
 
 ## Running the Model
 
-After you have prepared your input files and are ready to run the program, use the command “./UVAFME_vx file_list.txt” in a terminal or command prompt window. This will run the model. Once the model has finished running, your output files will be in the **output_data** directory. 
+After you have prepared your input files and are ready to run the program, use the command `./UVAFME_vx file_list.txt` in a terminal or command prompt window. This will run the model. Once the model has finished running, your output files will be in the **output_data** directory. 
 
 See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) or the [website](https://uvafme.github.io/howtorun/) for more information.
