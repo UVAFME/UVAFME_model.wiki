@@ -9,5 +9,20 @@ In order to successfully run UVAFME, all the necessary files must be present in 
 * _UVAFME_vx_: the UVAFME executable file; the _vx_ denotes version
 
 * _file_list.txt_: the text file that tells the model where the input/output directories are located
-* **input_data**: the input directory
+* **input_data**: the input directory/ies
 * **output_data**: the output directory
+
+These files and folders need not be all in the same directory, but you must be sure to specify where these folders are located in _file_list.txt_.
+
+For a basic run, you must have these files present in the input directory:
+
+  * _UVAFME2018_runtime.txt_
+  * _UVAFME2018_rangelist.csv_
+  * _UVAFME2018_specieslist.csv_
+  * _UVAFME2018_litterpars.csv_
+  * _UVAFME2018_climate.csv_
+  * _UVAFME2018_climate_stddev.csv_
+  * _UVAFME2018_climate_ex.csv_
+  * _UVAFME2018_climate_ex_stddev.csv_
+  * _UVAFME2018_site.csv_
+  * _UVAFME2018_site.csv_
