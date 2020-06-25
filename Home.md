@@ -5,6 +5,7 @@ Welcome to the UVAFME_model wiki!
 The UVA Forest Model Enhanced (UVAFME) is an update and extension of the individual-based gap model FAREAST [(Yan & Shugart 2005)](
 https://www.jstor.org/stable/3566334?seq=1#metadata_info_tab_contents). As a traditional gap model, UVAFME simulates the establishment, growth, and mortality of individual trees on independent patches (i.e. plots) of a forested landscape. The model is only spatially distributed in the vertical dimension, and plots are assumed to have no direct spatial interactions with one another. Through a Monte Carlo-style aggregation, the average of several hundred of these independent patches represents the average expected conditions of a forested landscape through time. As such, output from UVAFME is comparable to a statistically robust sampling of replicate forest inventory plots.
 
+
 UVAFME is written using modern Fortran (90+).
 
 Scripting involved in testing, automation, and post-processing may include Bash, Python, R, and perhaps others.
