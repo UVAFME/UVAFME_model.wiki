@@ -1,0 +1,13 @@
+UVAFME is written in Fortran(90), and can be run on a Linux platform and easily compiled on a Linux system with the [ifort](https://software.intel.com/en-us/fortran-compilers)compiler. Each site simulated in UVAFME is independent from other sites. Thus, when simulating multiple sites, UVAFME runs them in succession. This setup means that UVAFME simulations may be run `interactively' (i.e. from an active command line session), or distributed across several linux nodes via a job manager such as SLURM.
+
+--------
+
+##Files needed to run UVAFME
+
+In order to successfully run UVAFME, all the necessary files must be present in the correct directories and with the correct naming system. These files/folders must be present (though they need not be named as below):
+
+* _UVAFME_vx_: the UVAFME executable file; the _vx_ denotes version
+
+* _file_list.txt_: the text file that tells the model where the input/output directories are located
+* **input_data**: the input directory
+* **output_data**: the output directory
