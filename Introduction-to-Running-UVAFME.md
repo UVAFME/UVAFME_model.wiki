@@ -24,7 +24,7 @@ For a basic run, you must have these files present in the input directory:
   * _UVAFME2018_climate_stddev.csv_
   * _UVAFME2018_climate_ex.csv_
   * _UVAFME2018_climate_ex_stddev.csv_
-  * _UVAFME2018_site.csv_
+  * _UVAFME2018_sitelist.csv_
   * _UVAFME2018_site.csv_
 
 See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) for more information about input/output files and parameterization.
