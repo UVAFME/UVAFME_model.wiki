@@ -15,5 +15,28 @@ The current parameters are as follows:
 | 9 | **s**  | initial height-DBH relationship  | m/cm |
 | 10 | **g**  | growth parameter  |   | 
 | 11 | **bulk**  | bulk density of wood  | tonnes/m<sup>3</sup> | 
-| 12 | **D_L**  | scalar parameter for leaf area ~ D<sub>cbb</sub><sup>2</sup> |  | 
+| 12 | **D_L**  | scalar parameter for leaf area ~ D<sub>cbb</sub><sup>2</sup> relationship |  | 
 | 13 | **LMA**  | leaf mass per area | tonnes C/ha|
+| 14 | **gdd_min**  | minimum degree-day threshold | degree-days |
+| 15 | **gdd_opt**  | optimum degree-days | degree-days |
+| 16 | **gdd_max**  | maximum degree-days threshold | degree-days |
+| 17 | **shade**  | relative shade tolerance | 1-5; 5 = least tolerant |
+| 18 | **drought**  | relative drought tolerance | 1-6; 6 = least tolerant |
+| 19 | **flood**  | relative flood tolerance | 1-6; 6 = least tolerant |
+| 20 | **permf**  | relative permafrost tolerance | 1-3; 3 = least tolerant |
+| 21 | **nutrient**  | relative low nutrient tolerance | 1-3; 3 = least tolerant |
+| 22 | **back_thick**  | bark thickness per cm DBH | cm bark/cm DBH |
+| 23 | **fire_regen**  | relative ability of plant to resprout or reproduce seed following fire | 1-6; 1 = high reproduction post fire; 6 = low reproduction post fire |
+| 24 | **stress**  | relative tolerance to surviving low growth periods | 1-5; 5 = least tolerant |
+| 25 | **death**  | relative ability to live to **age_max** | 1-3; 3 = least likely |
+| 26 | **evergreen**  | evergreen or deciduous | 1 = evergreen; 0 = deciduous |
+| 27 | **litter_class**  | litter class type | integer |
+| 28 | **invader**  | probability of inseeding from outside plot | 0 to 1 |
+| 29 | **seed**  | seeding from within plot | seeds/m<sup>2</sup> |
+| 30 | **sprout**  | average sprouts produced per individual | |
+| 31 | **layering**  | ability of species to reproduce by layering | 0 = no; 1 = yes |
+| 32 | **org_resp**  | relative ability of species to reproduce on deep organic/moss layers | 1-3; 3 = least tolerant |
+| 33 | **NDE**  | proportion of seedbank lost annually | 0 to 1 |
+| 34 | **NDS**  | proportion of seedlings lost annually | 0 to 1 |
+| 35 | **species_id**  | unique eight character code consisting of first four letters of genus and first four letters of species | character |
+
