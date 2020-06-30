@@ -9,3 +9,10 @@ The sitelist file must have the site IDs of each site to be run present in the *
 
 ## Site file
 The site file contains site-specific parameters for each site. The **site** column must match those set up in the sitelist file and in all other input files.
+
+The current parameters are as follows:
+
+| Column Number  | Parameter Name | Description | Units | Potential Source |
+| ------------- | ------------- |------------- | ------------- | -------------|
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
