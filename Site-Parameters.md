@@ -16,3 +16,14 @@ The current parameters are as follows:
 | ------------- | ------------- |------------- | ------------- | -------------|
 | 1  | **site**  | unique site ID  | integer  | user-defined  |
 | 2 | **latitude**  | latitude of site  | decimal degrees  | site description; grid  |
+| 3 | **longitude**  | longitude of site  | decimal degrees  | site description; grid  |
+| 4 | **name**  | site name  | character  | site description; user-defined  |
+| 5 | **region**  | site region (e.g. state, country, etc.)  | character  | site description; user-defined; map  |
+| 6 | **elevation**  | elevation of site  | meters  | digital elevation model; site description  |
+| 7 | **slope**  | slope of site  | degrees  | digital elevation model; site description  |
+| 8 | **aspect**  | aspect of site  | degrees | digital elevation model; site description  |
+| 9 | **a_sat**  | saturation capacity of mineral (A) layer  | volumetric (0 to 1) | site description; soil maps  |
+| 10 | **a_fc**  | field capacity of mineral (A) layer   | volumetric (0 to 1)  | site description; soil maps  |
+| 11 | **fire_prob**  | number of fires in 1000 years  | 1000/FRI  | fire history maps; literature; site descriptions  |
+| 12 | **wind_prob**  | number of windthrow events in 1000 years  | 1000/WRI  | literature; site descriptions  |
+| 13 | **gcm_year**  | year to start climate change | years  | literature; site descriptions; fire history polygons  |
