@@ -27,3 +27,5 @@ The current parameters are as follows:
 | 11 | **fire_prob**  | number of fires in 1000 years  | 1000/FRI  | fire history maps; literature; site descriptions  |
 | 12 | **wind_prob**  | number of windthrow events in 1000 years  | 1000/WRI  | literature; site descriptions  |
 | 13 | **gcm_year**  | year to start climate change | years  | literature; site descriptions; fire history polygons  |
+
+**Note that these columns must be in the correct order as shown above as UVAFME does not use column names to read in parameters, only column order. This also means that you can rename the columns as you see fit**
