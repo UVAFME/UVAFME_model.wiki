@@ -1,5 +1,7 @@
 The *UVAFME2018_specieslist.csv* contains the species-level parameters for each species to be simulated. Most parameters can be determined from a literature review (see [Burns & Honkala 1990](https://www.srs.fs.usda.gov/pubs/misc/ag_654/table_of_contents.htm), for example).
 
+The **species_id** column must match those set up in the rangelist file.
+
 The current parameters are as follows:
 
 | Column Number  | Parameter Name | Description | Units |
@@ -40,6 +42,7 @@ The current parameters are as follows:
 | 34 | **NDS**  | proportion of seedlings lost annually | 0 to 1 |
 | 35 | **species_id**  | unique eight character code consisting of first four letters of genus and first four letters of species | character |
 
+Note that these columns must be in the correct order as shown above as UVAFME does not use column names to read in parameters, only column order. This also means that you can rename the columns as you see fit.
 
 See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) for more information about these parameters. 
 
