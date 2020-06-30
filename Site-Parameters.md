@@ -14,5 +14,5 @@ The current parameters are as follows:
 
 | Column Number  | Parameter Name | Description | Units | Potential Source |
 | ------------- | ------------- |------------- | ------------- | -------------|
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1  | **site**  | unique site ID  | integer  | user-defined  |
+| 2 | **latitude**  | latitude of site  | decimal degrees  | site description; grid  |
