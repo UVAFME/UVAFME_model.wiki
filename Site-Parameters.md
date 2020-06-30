@@ -28,4 +28,8 @@ The current parameters are as follows:
 | 12 | **wind_prob**  | number of windthrow events in 1000 years  | 1000/WRI  | literature; site descriptions  |
 | 13 | **gcm_year**  | year to start climate change | years  | literature; site descriptions; fire history polygons  |
 
-*Note that these columns must be in the correct order as shown above as UVAFME does not use column names to read in parameters, only column order. This also means that you can rename the columns as you see fit*
+*Note that these columns must be in the correct order as shown above as UVAFME does not use column names to read in parameters, only column order. This also means that you can rename the columns as you see fit.*
+
+## How To Parameterize??
+
+There are a variety of sources you could use to acquire data for these parameters. As stated above I recommend using a digital elevation model (DEM) for the topography characteristics (i.e. elevation, slope, aspect). The quality and spatial resolution of the chosen DEM should be considered. If you are trying to simulate a very specific location, a smaller spatial resolution DEM is more beneficial. Otherwise if you are running the model at specific sites (e.g. inventory locations) were these topographic characteristics were measured, it might make more sense to use those values. 
