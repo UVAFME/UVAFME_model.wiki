@@ -14,6 +14,6 @@ The current parameters are as follows:
 | 8 | **ht_max**  | average maximum height  | meters |
 | 9 | **s**  | initial height-DBH relationship  | m/cm |
 | 10 | **g**  | growth parameter  |   | 
-| 11 | **bulk**  | bulk density of wood  | t/m^3  | 
-| 12 | **wind_prob**  | number of windthrow events in 1000 years  | 1000/WRI  | 
-| 13 | **gcm_year**  | year to start climate change | years  |
+| 11 | **bulk**  | bulk density of wood  | tonnes/m<sup>3</sup> | 
+| 12 | **D_L**  | scalar parameter for leaf area ~ D<sub>cbb</sub><sup>2</sup> |  | 
+| 13 | **LMA**  | leaf mass per area | tonnes C/ha|
