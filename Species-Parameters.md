@@ -1,3 +1,6 @@
+
+## Specieslist File
+
 The *UVAFME2018_specieslist.csv* contains the species-level parameters for each species to be simulated. Most parameters can be determined from a literature review (see [Burns & Honkala 1990](https://www.srs.fs.usda.gov/pubs/misc/ag_654/table_of_contents.htm), for example).
 
 The **species_id** column must match those set up in the rangelist file.
@@ -46,3 +49,17 @@ The current parameters are as follows:
 
 See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) for more information about these parameters. 
 
+## Rangelist File
+
+The *UVAFME2018_rangelist.csv* file determines which species are eligible for colonization and growth at each site. The column names are the 8-character ids set up in the specieslist file (see above), and the rows are each site. If a species is present at a site, then the column/row will have a 1. If a species is absent, the column/row will be 0. The presence/absence of a species is generally derived from species range maps (see [Little 1971](https://www.fs.fed.us/database/feis/pdfs/Little/aa_SupportingFiles/LittleMaps.html), for example) or site descriptions.
+
+**VERY IMPORTANT**: This is the only file where the column names are actually explicitly read by UVAFME. They must match the **species_id** column from the specieslist file. 
+
+The file is set up as follows:
+
+| Column Number  | Parameter Name | Description | Units |
+| ------------- | ------------- |------------- | ------------- |
+| 1  | **site**  | unique site ID  | integer  | 
+| 2 | **latitude**  | latitude of site  | decimal degrees | 
+| 3 | **longitude**  | longitude of site  | decimal degrees | 
+| 4...n<sub>species</sub> | **unique species ID**  | presence or absence of species at site  | 0: absent; 1: present | 
