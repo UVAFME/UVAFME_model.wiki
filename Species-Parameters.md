@@ -40,3 +40,6 @@ The current parameters are as follows:
 | 34 | **NDS**  | proportion of seedlings lost annually | 0 to 1 |
 | 35 | **species_id**  | unique eight character code consisting of first four letters of genus and first four letters of species | character |
 
+
+See the [How To Guide](https://github.com/UVAFME/UVAFME_model/blob/main/Running_UVAFME.pdf) for more information about these parameters. 
+
