@@ -1,0 +1,1 @@
+The UVAFME site parameters are read into the model via the _UVAFME2018_site.csv_ and the _UVAFME2018_sitelist.csv_.
