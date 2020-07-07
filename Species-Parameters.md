@@ -41,9 +41,10 @@ The current parameters are as follows:
 | 30 | **sprout**  | average sprouts produced per individual | |
 | 31 | **layering**  | ability of species to reproduce by layering | 0 = no; 1 = yes |
 | 32 | **org_resp**  | relative ability of species to reproduce on deep organic/moss layers | 1-3; 3 = least tolerant |
-| 33 | **NDE**  | proportion of seedbank lost annually | 0 to 1 |
-| 34 | **NDS**  | proportion of seedlings lost annually | 0 to 1 |
-| 35 | **species_id**  | unique eight character code consisting of first four letters of genus and first four letters of species | character |
+| 33 | **recr_age**  | age at which species can start reproducing | years |
+| 34 | **NDE**  | proportion of seedbank lost annually | 0 to 1 |
+| 35 | **NDS**  | proportion of seedlings lost annually | 0 to 1 |
+| 36 | **species_id**  | unique eight character code consisting of first four letters of genus and first four letters of species | character |
 
 *Note that these columns must be in the correct order as shown above as UVAFME does not use column names to read in parameters, only column order. This also means that you can rename the columns as you see fit.*
 
